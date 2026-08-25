@@ -1,0 +1,28 @@
+
+> job-tracker@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 549ms
+✓ Running next.config.ts took 49ms
+
+○ Compiling / ...
+ HEAD / 200 in 4.0s (next.js: 3.6s, application-code: 374ms)
+ GET / 200 in 146ms (next.js: 13ms, application-code: 133ms)
+ GET /applications 200 in 798ms (next.js: 758ms, application-code: 40ms)
+ GET /pipeline 200 in 659ms (next.js: 595ms, application-code: 65ms)
+ GET /documents 200 in 459ms (next.js: 418ms, application-code: 41ms)
+ GET / 200 in 67ms (next.js: 4ms, application-code: 63ms)
+ GET /applications 200 in 32ms (next.js: 4ms, application-code: 28ms)
+ GET /pipeline 200 in 39ms (next.js: 7ms, application-code: 32ms)
+ GET /documents 200 in 44ms (next.js: 10ms, application-code: 34ms)
+ GET / 200 in 67ms (next.js: 8ms, application-code: 59ms)
+ GET /applications 200 in 45ms (next.js: 16ms, application-code: 29ms)
+ GET /pipeline 200 in 31ms (next.js: 8ms, application-code: 24ms)
+ GET /documents 200 in 29ms (next.js: 6ms, application-code: 22ms)
+ GET / 200 in 77ms (next.js: 11ms, application-code: 66ms)
+ GET /applications 200 in 41ms (next.js: 7ms, application-code: 34ms)
+ GET /pipeline 200 in 27ms (next.js: 5ms, application-code: 22ms)
+ GET /documents 200 in 47ms (next.js: 8ms, application-code: 39ms)
